@@ -1,4 +1,4 @@
-FROM ghcr.io/renovatebot/renovate:full@sha256:736c8ea262f6d751ba8d6ef06909313e4e0f000bfefd1e37dcd2e55cedf7cae6
+FROM ghcr.io/renovatebot/renovate:full@sha256:8b30e82cd00c7c83fda61626374a6d15f4b936702a98c476676285cacfc0cb40
 
 ARG ANDROID_API_LEVEL=35
 ARG ANDROID_BUILD_TOOLS_VERSION=35.0.0
